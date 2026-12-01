@@ -3,106 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pickleball Genie — AI Pickleball Training for iPhone</title>
-<meta name="description" content="AI-generated pickleball workouts sized to your time and DUPR level. Drill library, guided sessions, skill check, and offline training — no coach, no partner, no budget required. Coming soon to the App Store.">
+<title>Pickleball Genie: an AI pickleball coach for iPhone</title>
+<meta name="description" content="AI-generated pickleball workouts sized to your time and DUPR level. Drill library, guided sessions, skill check and offline training for players with no coach, no partner and no budget. Coming soon to the App Store.">
 <meta name="theme-color" content="#120A38">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/righteous.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="landing.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pickleball Genie — AI Pickleball Training for iPhone">
-<meta property="og:description" content="Your AI pickleball coach. Personalized drills, guided sessions, and progress tracking. Coming soon to the App Store.">
-<meta property="og:url" content="https://denmanjohn-maker.github.io/pickleball-training-genie-ios/">
-<meta property="og:image" content="https://denmanjohn-maker.github.io/pickleball-training-genie-ios/img/og.jpg">
+<meta property="og:title" content="Pickleball Genie: your AI pickleball coach">
+<meta property="og:description" content="Workouts sized to your time and your DUPR level, a guided session runner, and drills that work solo. Coming soon to the App Store.">
+<meta property="og:url" content="https://pickleball-training-genie-ios.pages.jdtechprojects.net/">
+<meta property="og:image" content="https://pickleball-training-genie-ios.pages.jdtechprojects.net/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="page">
   <nav class="topnav" aria-label="Site">
-    <a class="nav-brand" href="index.html">PICKLEBALL GENIE</a>
+    <a class="nav-brand" href="index.html"><img src="img/apple-touch-icon.png" alt="" width="34" height="34">Pickleball Genie</a>
     <div class="nav-links">
+      <a class="hide-s" href="#how">How it works</a>
+      <a class="hide-s" href="#features">Features</a>
       <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
+      <a class="hide-s" href="privacy.html">Privacy</a>
     </div>
   </nav>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1 class="wordmark">
-          <span class="line1">PICKLEBALL</span>
-          <span class="line2">GENIE</span>
-        </h1>
-        <p class="tagline">Your AI pickleball coach. In your pocket.</p>
-        <p class="subline">Personalized workouts, guided drills, and real progress &mdash; built for players with no coach, no partner, and no budget.</p>
+        <p class="logotype" aria-hidden="true"><span>Pickleball</span><span>Genie</span></p>
+        <h1>Your AI pickleball coach. <span class="glow">In your pocket.</span></h1>
+        <p class="subline">Tell the Genie your DUPR level and how long you've got. It builds a drilling workout for the skills just above where you play today, then coaches you through it, drill by drill. Built for players with no coach, no partner and no budget.</p>
         <div class="cta-row">
-          <span class="pill-primary">Coming soon to the App&nbsp;Store</span>
-          <a class="pill-secondary" href="support.html">Questions? Get support</a>
+          <span class="status" role="note"><span class="dot" aria-hidden="true"></span>Coming soon to the App&nbsp;Store · iPhone, iOS&nbsp;17+</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#how">See how it works</a>
+          <a class="btn btn-secondary" href="support.html">Questions? Get support</a>
         </div>
       </div>
       <div class="hero-art">
-        <img src="img/genie-hero.png" alt="The Pickleball Genie mascot — a smiling purple genie holding a pickleball paddle and a golden lamp" width="435" height="456">
+        <img class="genie" src="img/genie-hero.png" alt="The Pickleball Genie mascot, a smiling purple genie holding a pickleball paddle and a golden lamp" width="435" height="456">
       </div>
     </section>
 
-    <section class="mission" aria-label="Mission">
-      <p>Whether you're a 2.0 just off your first open play or chasing your next DUPR milestone, the Genie builds the practice plan &mdash; you bring the paddle.</p>
+    <section id="how" class="how" aria-labelledby="how-title">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">Three wishes, one better game.</h2>
+      <div class="how-grid">
+        <ol class="wishes">
+          <li>
+            <h3>Set your level</h3>
+            <p>Enter your singles and doubles DUPR, or take the 60-second Skill Check if you don't have a rating yet. Then pick the rating you're chasing.</p>
+          </li>
+          <li>
+            <h3>Say how long you've got</h3>
+            <p>Fifteen minutes before work or a full hour at the courts. Tell it who's training (just you, a partner or a group) and every drill fits.</p>
+          </li>
+          <li>
+            <h3>Get a workout, then run it</h3>
+            <p>The Genie picks drills at and just above your level and sequences them into a warm-up, a drill block and a cool-down, with coaching notes. Guided Session mode times every step.</p>
+          </li>
+        </ol>
+
+        <div class="phones" role="img" aria-label="Illustration of two app screens: a 30-minute workout plan for a 3.0 player working toward 3.5, and the guided session runner counting down a third-shot drop drill">
+          <div class="phone">
+            <div class="screen">
+              <p class="app-eyebrow">Today's workout</p>
+              <p class="app-title">30 min · 3.0 → 3.5</p>
+              <p class="app-meta">Just me · 4 drills</p>
+              <ul class="plan">
+                <li><span class="badge cyan">Warm-up</span><b>Wall dinks, forehand &amp; backhand</b><i>5 min</i></li>
+                <li><span class="badge magenta">Drops</span><b>Third-shot drop ladder</b><i>10 min</i></li>
+                <li><span class="badge gold">Serving</span><b>Deep-serve targets</b><i>10 min</i></li>
+                <li><span class="badge cyan">Cool-down</span><b>Shadow footwork + stretch</b><i>5 min</i></li>
+              </ul>
+              <span class="app-btn">Start guided session</span>
+            </div>
+          </div>
+          <div class="phone back">
+            <div class="screen run">
+              <p class="app-eyebrow">Drill 2 of 4 · Drops</p>
+              <p class="app-title">Third-shot drop ladder</p>
+              <div class="ring"><span>07:42</span></div>
+              <p class="cue">Coaching cue: lift from the legs and land it in the kitchen, not at the net.</p>
+              <div class="app-controls"><span class="pause">Pause</span><span>+1 min</span><span>Skip</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="fineprint">App screens shown as an illustration.</p>
     </section>
 
-    <section aria-labelledby="features-title">
-      <h2 class="section-title" id="features-title">What the Genie grants you</h2>
-      <div class="feature-grid">
-        <div class="feature-card accent-cyan">
+    <section class="mission" aria-label="Who it's for">
+      <p>Whether you're a 2.0 just off your first open play or chasing your next DUPR milestone, the Genie builds the practice plan. <span class="glow-gold">You bring the paddle.</span></p>
+    </section>
+
+    <section id="features" aria-labelledby="features-title">
+      <p class="kicker">Features</p>
+      <h2 id="features-title">What the Genie grants you</h2>
+      <div class="feature-lead">
+        <div class="lead-card cyan">
           <h3>Workouts built for you</h3>
-          <p>AI-generated sessions sized to the time you actually have: a warm-up, a sequenced drill block, and a cool-down.</p>
+          <p>AI-generated sessions sized to the time you actually have: a warm-up, a sequenced drill block and a cool-down, all at your level.</p>
         </div>
-        <div class="feature-card accent-magenta">
+        <div class="lead-card magenta">
           <h3>Guided Session mode</h3>
-          <p>A full-screen runner with countdowns walks you through every drill, one step at a time, and saves the session to your history automatically.</p>
+          <p>A full-screen runner with countdowns, spoken cues and haptics walks you through every drill and saves the session to your history.</p>
         </div>
-        <div class="feature-card accent-gold">
-          <h3>Drill library</h3>
-          <p>Browse 10 skill categories &mdash; dinking, drops, serving, resets, and more &mdash; with skill-level filters and video demonstrations.</p>
-        </div>
-        <div class="feature-card accent-magenta">
-          <h3>&ldquo;For You&rdquo; picks</h3>
-          <p>Recommendations tuned to your singles and doubles DUPR ratings and the parts of your game you want to grow.</p>
-        </div>
-        <div class="feature-card accent-gold">
-          <h3>60-second Skill Check</h3>
-          <p>No rating? A quick, jargon-free self-assessment places you on the skill scale so day one still fits your game.</p>
-        </div>
-        <div class="feature-card accent-cyan">
-          <h3>Learn the game</h3>
-          <p>Scoring, serving rules, the kitchen, common faults, and a full glossary &mdash; readable offline, no signal required.</p>
-        </div>
-        <div class="feature-card accent-gold">
-          <h3>Video self-review</h3>
-          <p>Record your strokes and review them frame by frame against a form checklist. Your clips never leave your device.</p>
-        </div>
-        <div class="feature-card accent-cyan">
-          <h3>Tournament finder</h3>
-          <p>See upcoming events near your home city so your training has something to point at.</p>
-        </div>
-        <div class="feature-card accent-magenta">
-          <h3>Streaks &amp; weekly goals</h3>
-          <p>Watch the work add up with training streaks and weekly targets &mdash; and take your drills to the court with offline caching.</p>
+        <div class="lead-card gold">
+          <h3>Drills that work solo</h3>
+          <p>Pick "Just me" and you'll never get a partner drill. The beginner drills are built for a wall, a basket of balls and you.</p>
         </div>
       </div>
+      <ul class="feature-list">
+        <li><b>Drill library</b><span>Ten skill categories, from dinking and drops to resets and serving, with level filters and video demos.</span></li>
+        <li><b>“For You” picks</b><span>Recommendations tuned to your singles and doubles ratings and the parts of your game you want to grow.</span></li>
+        <li><b>60-second Skill Check</b><span>No rating? A quick, jargon-free self-assessment places you on the skill scale.</span></li>
+        <li><b>Learn the game</b><span>Scoring, serving rules, the kitchen, common faults and a glossary, readable offline.</span></li>
+        <li><b>Video self-review</b><span>Record your strokes and review them frame by frame against a form checklist. Clips never leave your phone.</span></li>
+        <li><b>Tournament finder</b><span>Upcoming events near your home city, so your training has something to aim at.</span></li>
+        <li><b>Streaks &amp; weekly goals</b><span>Watch the work add up, and take your drills to the court with offline caching.</span></li>
+      </ul>
     </section>
 
     <section class="availability" aria-labelledby="availability-title">
-      <h2 class="section-title" id="availability-title">Get the app</h2>
-      <p class="platform">iPhone &middot; iOS 17 or later</p>
-      <span class="pill-primary">Coming soon to the App&nbsp;Store</span>
-      <p class="contact">Questions, bugs, or feature ideas: <a href="mailto:denman.john@gmail.com">denman.john@gmail.com</a></p>
+      <h2 id="availability-title">Coming soon to the App Store</h2>
+      <p class="platform">iPhone · iOS 17 or later</p>
+      <p>Questions, bugs or feature ideas? The <a href="support.html">support page</a> has answers and a way to reach the developer.</p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Pickleball Genie &middot; <a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a></p>
+    <p>&copy; 2026 Pickleball Genie · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></p>
+    <p class="more">More apps from the same developer:
+      <a href="https://pickleball-screensaver.pages.jdtechprojects.net/">Pickleball Screensaver</a> ·
+      <a href="https://glimpse.pages.jdtechprojects.net/">Glimpse</a> ·
+      <a href="https://hypericon.pages.jdtechprojects.net/">HyperIcon</a> ·
+      <a href="https://macdisksleuth.pages.jdtechprojects.net/">MacDiskSleuth</a>
+    </p>
   </footer>
 </div>
 </body>
